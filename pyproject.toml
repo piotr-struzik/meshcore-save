@@ -1,0 +1,10 @@
+[project]
+name = "meshcore-save"
+version = "0.1.0"
+description = "Save MeshCore channel messages to per-channel log files"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "meshcore",
+    "pyyaml",
+]

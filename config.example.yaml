@@ -1,0 +1,19 @@
+meshcore:
+  device: /dev/ttyACM0 # Serial device for MeshCore
+  baudrate: 115200
+
+dedupe:
+  enabled: true
+  ttl_seconds: 3600
+
+logging:
+  save_messages: true
+  log_dir: logs
+  log_level: INFO
+  log_format: "%(asctime)s | %(sender)s | %(text)s | hops: %(hops)s | age: %(age)s"
+  include_fields:
+    - sender
+    - text
+    - hops
+    - age
+    - timestamp
